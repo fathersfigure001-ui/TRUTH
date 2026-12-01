@@ -6,7 +6,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<script>
+   alert("You are welcome");
 
+</script>
 <header>
   <h1><span>WELCOME🤝</span></h1>
   <nav>
@@ -102,6 +105,8 @@
     <p><strong>Phone:</strong> 0778248224 &nbsp; | &nbsp; <strong>Email:</strong> fathersfigure001@gmail.com</p>
     <p><strong>Location:</strong> Lynch Street, Monrovia, Liberia</p><br>
     <form onsubmit="sendMessage(event)">
+      action = "https://formspree.io/f/xqpqrzyo"
+      method = "POST"
       <input type="text" id="name" placeholder="Your Name" required>
       <input type="email" id="email" placeholder="Your Email" required>
       <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
